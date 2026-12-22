@@ -1,8 +1,8 @@
 # Suleiman Abdulkadir
 
-**Software & DevOps Engineer**
+**Software Engineer | DevOps & Cloud Engineering**
 
-I build software applications, automate cloud infrastructure and engineer reliable delivery pipelines. My work spans software engineering, AWS cloud architecture, infrastructure as code, CI/CD automation and application security.
+I build software applications, automate cloud infrastructure and develop reliable delivery pipelines. My work spans software engineering, AWS cloud architecture, infrastructure as code, CI/CD automation and application security.
 
 [Portfolio](https://suleops.dev) · [LinkedIn](https://linkedin.com/in/suletete) · [Email](mailto:suleiman.abdulkadir.dev@gmail.com)
 
@@ -16,7 +16,7 @@ I build software applications, automate cloud infrastructure and engineer reliab
 ## Selected engineering projects
 
 - **[DriftGuard](https://github.com/suletetes/DriftGuard)** (validated prototype)  
-  GitOps platform that reconciles an AWS EKS cluster against Git. Terraform provisions networking, IAM and the cluster; ArgoCD owns day-2 state with Gatekeeper policies and observability. CI runs Terraform checks, policy conformance tests and secret scanning. Architecture notes in [docs/architecture](https://github.com/suletetes/DriftGuard/tree/main/docs/architecture).
+  Terraform provisions the AWS networking, IAM and EKS infrastructure, while Argo CD continuously reconciles Kubernetes workloads from Git. Gatekeeper enforces admission policies, with observability tooling providing operational visibility. CI runs Terraform checks, policy conformance tests and secret scanning. Architecture notes in [docs/architecture](https://github.com/suletetes/DriftGuard/tree/main/docs/architecture).
 
 - **[VaultStream](https://github.com/suletetes/vaultstream)** (development prototype)  
   Encrypted file vault on AWS. Per-file KMS envelope encryption, DynamoDB single-table metadata, Redis cache-aside reads and S3 lifecycle tiering, provisioned with AWS CDK. The development environment deploys through GitHub Actions using OIDC, with signed-URL sharing and an audit log. Diagrams in [docs](https://github.com/suletetes/vaultstream/tree/main/docs).
@@ -30,7 +30,7 @@ I build software applications, automate cloud infrastructure and engineer reliab
 - **[TechVerse](https://github.com/suletetes/TechVerse)** (experimental)  
   Full-stack e-commerce application built with the MERN stack: React storefront, Express API, MongoDB data model and an admin dashboard. Covers authentication, product search, cart, wishlist and order tracking, with CI workflows configured for tests and deployment.
 
-## Engineering practices
+## Engineering principles and practices
 
 Standards I hold across the projects above:
 
@@ -40,12 +40,35 @@ Standards I hold across the projects above:
 - **Observability and recovery:** metrics, traces and rollback paths defined before deployment.
 - **Documentation:** architecture and decisions live next to the code.
 
-## Core technical stack
+## Core Technical Stack
 
-- **Cloud and infrastructure:** <img src="./assests/icons/devops/aws.svg" height="24" alt="" /> AWS, <img src="./assests/icons/devops/terraform.svg" height="24" alt="" /> Terraform, AWS CDK, AWS SAM, <img src="./assests/icons/devops/kubernetes.svg" height="24" alt="" /> Kubernetes, <img src="./assests/icons/devops/argocd.svg" height="24" alt="" /> ArgoCD, <img src="./assests/icons/devops/docker.svg" height="24" alt="" /> Docker, <img src="./assests/icons/devops/githubactions.svg" height="24" alt="" /> GitHub Actions, AWS CodePipeline, AWS CodeDeploy
-- **Languages and backend:** <img src="./assests/icons/web/typescript.svg" height="24" alt="" /> TypeScript, <img src="./assests/icons/programming/python.svg" height="24" alt="" /> Python, <img src="./assests/icons/web/nodejs.svg" height="24" alt="" /> Node.js, <img src="./assests/icons/web/express.svg" height="24" alt="" /> Express, <img src="./assests/icons/web/fastapi.svg" height="24" alt="" /> FastAPI
-- **Data and application:** <img src="./assests/icons/database/postgresql.svg" height="24" alt="" /> PostgreSQL, DynamoDB, <img src="./assests/icons/database/redis.svg" height="24" alt="" /> Redis, <img src="./assests/icons/database/mongodb.svg" height="24" alt="" /> MongoDB, <img src="./assests/icons/web/react.svg" height="24" alt="" /> React
+**Cloud & Infrastructure**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![AWS CDK](https://img.shields.io/badge/AWS_CDK-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![AWS SAM](https://img.shields.io/badge/AWS_SAM-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+
+**Languages & Backend**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+**Data & Application**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
 ## Contact
 
-Open to Software Engineering, DevOps, Cloud Engineering and Platform Engineering opportunities, including remote roles. I am also available for freelance and consulting work. For professional inquiries, contact me through [LinkedIn](https://linkedin.com/in/suletete) or [email](mailto:suleiman.abdulkadir.dev@gmail.com).
+Open to opportunities across Software Engineering, DevOps and Cloud Engineering, including remote roles. Also interested in freelance engagements and engineering collaborations.
