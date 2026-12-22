@@ -1,26 +1,45 @@
 # Suleiman Abdulkadir
 
-**Software & DevOps Engineer** — cloud infrastructure, delivery automation and full-stack systems
+**Software & DevOps Engineer**
 
-I build software together with the infrastructure and operational workflows needed to run it reliably. My work centers on AWS, infrastructure as code, secure delivery pipelines and maintainable backend systems.
+I build software systems and automate the cloud infrastructure that supports them. My work focuses on AWS, infrastructure as code, CI/CD and full-stack development.
 
 [Portfolio](https://suleops.dev) · [LinkedIn](https://linkedin.com/in/suletete) · [Email](mailto:suleiman.abdulkadir.dev@gmail.com)
 
-## Selected engineering work
-
-- **[DriftGuard](https://github.com/suletetes/DriftGuard)** — GitOps infrastructure automation on AWS EKS. Terraform provisions the platform, ArgoCD reconciles the cluster against Git, with policy-as-code and observability built in.
-- **[VaultStream](https://github.com/suletetes/vaultstream)** — encrypted file vault with intelligent storage tiering. Per-file KMS envelope encryption, signed URLs, Redis cache-aside and event-driven processing on AWS.
-- **[EventForge](https://github.com/suletetes/EventForge)** — hybrid event processing platform. ECS Fargate for the API, Lambda for bursty background work, Step Functions sagas with compensation and SQS dead-letter queues.
-
-More projects and case studies at [suleops.dev](https://suleops.dev).
-
 ## Engineering focus
 
-- **Cloud & platform:** AWS, Terraform, Kubernetes, containers and orchestration
-- **Delivery & reliability:** CI/CD, GitOps, automated testing and operational workflows
-- **Application engineering:** TypeScript, Python, APIs, relational databases and full-stack development
-- **Security:** least-privilege access, secure delivery and data protection
+- **Cloud infrastructure:** AWS environments defined as code with Terraform, AWS CDK and SAM, from networking and IAM to the services that run on top.
+- **DevOps and platform engineering:** GitOps delivery with ArgoCD, GitHub Actions pipelines using OIDC credentials, and policy-as-code checks in CI.
+- **Software engineering:** TypeScript and Python services, from Express and FastAPI APIs to React front ends.
+- **Security and reliability:** least-privilege IAM, KMS encryption, secret scanning and automated rollback paths.
 
-## Connect
+## Selected engineering projects
 
-I'm open to software, DevOps and cloud engineering roles, including remote-friendly ones. Happy to talk cloud architecture, automation and building systems that scale.
+- **[DriftGuard](https://github.com/suletetes/DriftGuard)** (validated prototype)  
+  GitOps platform that reconciles an AWS EKS cluster against Git. Terraform provisions networking, IAM and the cluster; ArgoCD owns day-2 state with Gatekeeper policies and observability. CI runs Terraform checks, policy conformance tests and secret scanning.
+
+- **[VaultStream](https://github.com/suletetes/vaultstream)** (deployed demo, development)  
+  Encrypted file vault on AWS. Per-file KMS envelope encryption, DynamoDB single-table metadata, Redis cache-aside reads and S3 lifecycle tiering, provisioned with AWS CDK. The development environment deploys through GitHub Actions using OIDC, with signed-URL sharing and an audit log.
+
+- **[EventForge](https://github.com/suletetes/EventForge)** (validated prototype)  
+  Order processing platform that runs ECS Fargate and Lambda in one system: the Express API stays on containers for consistent latency while bursty work runs serverless. Step Functions coordinates a saga with compensation, EventBridge fans out to SQS queues with dead-letter alarms, and X-Ray traces requests.
+
+- **[ShipGuard](https://github.com/suletetes/ShipGuard)** (validated prototype)  
+  Deployment platform with security gates. AWS CodePipeline builds and scans the artifact, deploys to staging for approval, then shifts canary traffic with CodeDeploy blue/green. CloudWatch alarms trigger automatic rollback on 5xx errors.
+
+- **[TechVerse](https://github.com/suletetes/TechVerse)** (experimental)  
+  Full-stack e-commerce application built with the MERN stack: React storefront, Express API, MongoDB data model and an admin dashboard. Covers authentication, product search, cart, wishlist and order tracking, with CI workflows configured for tests and deployment.
+
+## Engineering practices
+
+Patterns applied across the projects above: infrastructure as code with plan and validate stages, policy conformance tests and secret scanning in CI ([DriftGuard](https://github.com/suletetes/DriftGuard)), OIDC-based cloud credentials instead of long-lived keys, and architecture documentation kept next to the code ([EventForge](https://github.com/suletetes/EventForge)).
+
+## Core technical stack
+
+- **Cloud and infrastructure:** AWS, Terraform, Kubernetes, ArgoCD, Docker, GitHub Actions
+- **Languages and backend:** TypeScript, Python, Node.js, Express, FastAPI
+- **Data and application:** PostgreSQL, DynamoDB, Redis, MongoDB, React
+
+## Contact
+
+Open to Software Engineering, DevOps, Cloud Engineering and Platform Engineering opportunities, including remote roles. I am also available for freelance and consulting work. For professional inquiries, contact me through [LinkedIn](https://linkedin.com/in/suletete) or [email](mailto:suleiman.abdulkadir.dev@gmail.com).
