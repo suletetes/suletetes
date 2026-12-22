@@ -1,200 +1,74 @@
 # Suleiman Abdulkadir
 
-**Software & DevOps Engineer** · AWS infrastructure · CI/CD automation · Full-stack
+**Software Engineer | DevOps & Cloud Engineering**
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/suletete)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:suleiman.abdulkadir.dev@gmail.com)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat&logo=github&logoColor=white)](https://suleops.dev/)
+I build software applications, automate cloud infrastructure and develop reliable delivery pipelines. My work spans software engineering, AWS cloud architecture, infrastructure as code, CI/CD automation and application security.
 
----
+[Portfolio](https://suleops.dev) · [LinkedIn](https://linkedin.com/in/suletete) · [Email](mailto:suleiman.abdulkadir.dev@gmail.com)
 
-## About Me
+## Engineering focus
 
-**What I do:**
-- Design and ship scalable, secure systems by bridging development and operations
-- Build and automate cloud infrastructure on AWS with CI/CD pipelines and Infrastructure as Code
-- Develop production full-stack applications end to end, from API to interface
-- Design and optimize databases for performance at scale
-<!-- - Mobile app development (Android & iOS) with modern frameworks -->
+- **Cloud infrastructure:** AWS environments defined as code with Terraform, AWS CDK and SAM, from networking and IAM to the services that run on top.
+- **DevOps and platform engineering:** GitOps delivery with ArgoCD, GitHub Actions pipelines using OIDC credentials, and policy-as-code checks in CI.
+- **Software engineering:** TypeScript and Python services, from Express and FastAPI APIs to React front ends.
+- **Security and reliability:** least-privilege IAM, KMS encryption, secret scanning and automated rollback paths.
 
-**Where I'm headed:**
-- Deepening cloud-native and microservices architecture
-- Making security a default, not an afterthought, across the pipeline
-- Applying AI/ML to infrastructure automation
-- Contributing to open source and sharing what I learn
+## Selected engineering projects
 
+- **[DriftGuard](https://github.com/suletetes/DriftGuard)** (validated prototype)  
+  Terraform provisions the AWS networking, IAM and EKS infrastructure, while Argo CD continuously reconciles Kubernetes workloads from Git. Gatekeeper enforces admission policies, with observability tooling providing operational visibility. CI runs Terraform checks, policy conformance tests and secret scanning. Architecture notes in [docs/architecture](https://github.com/suletetes/DriftGuard/tree/main/docs/architecture).
 
-<!-- <div align="center">
-  <img height="100%" width="100%" src="./assests/giphy.gif" alt="Gif"/>
-</div> -->
+- **[VaultStream](https://github.com/suletetes/vaultstream)** (development prototype)  
+  Encrypted file vault on AWS. Per-file KMS envelope encryption, DynamoDB single-table metadata, Redis cache-aside reads and S3 lifecycle tiering, provisioned with AWS CDK. The development environment deploys through GitHub Actions using OIDC, with signed-URL sharing and an audit log. Diagrams in [docs](https://github.com/suletetes/vaultstream/tree/main/docs).
 
+- **[EventForge](https://github.com/suletetes/EventForge)** (validated prototype)  
+  Order processing platform that runs ECS Fargate and Lambda in one system: the Express API stays on containers for consistent latency while bursty work runs serverless. Step Functions coordinates a saga with compensation, EventBridge fans out to SQS queues with dead-letter alarms, and X-Ray traces requests.
 
----
+- **[ShipGuard](https://github.com/suletetes/ShipGuard)** (validated prototype)  
+  Deployment platform with security gates. AWS CodePipeline builds and scans the artifact, deploys to staging for approval, then shifts canary traffic with CodeDeploy blue/green. CloudWatch alarms trigger automatic rollback on 5xx errors.
 
-## Technical Expertise
+- **[TechVerse](https://github.com/suletetes/TechVerse)** (experimental)  
+  Full-stack e-commerce application built with the MERN stack: React storefront, Express API, MongoDB data model and an admin dashboard. Covers authentication, product search, cart, wishlist and order tracking, with CI workflows configured for tests and deployment.
 
-**DevOps & Cloud Infrastructure**
-<br>
-<div align="left">
-  <img src="./assests/icons/devops/aws.svg" height="40" alt="AWS" title="Amazon Web Services" />
-  <img width="12" />
-  <img src="./assests/icons/devops/azure.svg" height="40" alt="Azure" title="Microsoft Azure" />
-  <img width="12" />
-  <img src="./assests/icons/devops/docker.svg" height="40" alt="Docker" title="Docker" />
-  <img width="12" />
-  <img src="./assests/icons/devops/kubernetes.svg" height="40" alt="Kubernetes" title="Kubernetes" />
-  <img width="12" />
-  <img src="./assests/icons/devops/jenkins.svg" height="40" alt="Jenkins" title="Jenkins CI/CD" />
-  <img width="12" />
-  <img src="./assests/icons/devops/githubactions.svg" height="40" alt="GitHub Actions" title="GitHub Actions" />
-  <img width="12" />
-  <img src="./assests/icons/devops/git.svg" height="40" alt="Git" title="Git" />
-  <img width="12" />
-  <img src="./assests/icons/devops/bash.svg" height="40" alt="Bash" title="Bash Scripting" />
-  <img width="12" />
-  <img src="./assests/icons/devops/linux.svg" height="40" alt="Linux" title="Linux" />
-</div>
+## Engineering principles and practices
 
-<sub>Infrastructure as Code · Container Orchestration · CI/CD Pipelines · Cloud Architecture</sub>
+Standards I hold across the projects above:
 
-<br>
+- **Reproducible infrastructure:** every environment is version controlled and provisionable from code.
+- **Automated validation:** tests and deployment checks gate changes in CI.
+- **Least privilege:** scoped IAM roles and short-lived credentials.
+- **Observability and recovery:** metrics, traces and rollback paths defined before deployment.
+- **Documentation:** architecture and decisions live next to the code.
 
-**Programming & Development**
-<br>
-<div align="left">
-  <img src="./assests/icons/programming/python.svg" height="40" alt="Python" title="Python" />
-  <img width="12" />
-  <img src="./assests/icons/programming/java.svg" height="40" alt="Java" title="Java" />
-  <img width="12" />
-  <img src="./assests/icons/programming/cplusplus.svg" height="40" alt="C++" title="C++" />
-  <img width="12" />
-  <img src="./assests/icons/programming/c.svg" height="40" alt="C" title="C" />
-</div>
+## Core Technical Stack
 
-<sub>Backend Services · Systems Programming · Automation · API Development</sub>
+**Cloud & Infrastructure**
 
-<br>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![AWS CDK](https://img.shields.io/badge/AWS_CDK-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![AWS SAM](https://img.shields.io/badge/AWS_SAM-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 
-**Web Technologies**
-<br>
-<div align="left">
-  <img src="./assests/icons/web/html5.svg" height="40" alt="HTML5" title="HTML5" />
-  <img width="12" />
-  <img src="./assests/icons/web/css3.svg" height="40" alt="CSS3" title="CSS3" />
-  <img width="12" />
-  <img src="./assests/icons/web/javascript.svg" height="40" alt="JavaScript" title="JavaScript" />
-  <img width="12" />
-  <img src="./assests/icons/web/typescript.svg" height="40" alt="TypeScript" title="TypeScript" />
-  <img width="12" />
-  <img src="./assests/icons/web/react.svg" height="40" alt="React" title="React" />
-  <img width="12" />
-  <img src="./assests/icons/web/nodejs.svg" height="40" alt="Node.js" title="Node.js" />
-  <img width="12" />
-  <img src="./assests/icons/web/tailwindcss.svg" height="40" alt="TailwindCSS" title="TailwindCSS" />
-  <img width="12" />
-  <img src="./assests/icons/web/bootstrap.svg" height="40" alt="Bootstrap" title="Bootstrap" />
-  <img width="12" />
-  <img src="./assests/icons/web/django.svg" height="40" alt="Django" title="Django" />
-</div>
+**Languages & Backend**
 
-<sub>Full-Stack Development · Responsive UI · RESTful APIs · Modern Frameworks</sub>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-<br>
+**Data & Application**
 
-**Mobile Development**
-<br>
-<div align="left">
-  <img src="./assests/icons/mobile/flutter.svg" height="40" alt="Flutter" title="Flutter" />
-</div>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
-<sub>Cross-Platform Mobile Development (Flutter)</sub>
+## Contact
 
-<br>
-
-**Database Technologies**
-<br>
-<div align="left">
-  <img src="./assests/icons/database/postgresql.svg" height="40" alt="PostgreSQL" title="PostgreSQL" />
-  <img width="12" />
-  <img src="./assests/icons/database/mysql.svg" height="40" alt="MySQL" title="MySQL" />
-  <img width="12" />
-  <img src="./assests/icons/database/mongodb.svg" height="40" alt="MongoDB" title="MongoDB" />
-  <img width="12" />
-  <img src="./assests/icons/database/supabase.svg" height="40" alt="Supabase" title="Supabase" />
-</div>
-
-<sub>Schema Design · Query Optimization · Data Modeling · Performance Tuning</sub>
-
-<br>
-
-**Cybersecurity**
-<br>
-<div align="left">
-  <img src="./assests/icons/devops/linux.svg" height="40" alt="Linux" title="Linux" />
-  <img width="12" />
-  <img src="./assests/icons/security/wireshark.svg" height="40" alt="Wireshark" title="Wireshark" />
-  <img width="12" />
-  <img src="./assests/icons/security/nmap.svg" height="30" alt="Nmap" title="Nmap" />
-  <img width="12" />
-  <img src="./assests/icons/security/burpsuite.svg" height="40" alt="Burp Suite" title="Burp Suite" />
-  <img width="12" />
-  <img src="./assests/icons/security/metasploit.svg" height="40" alt="Metasploit" title="Metasploit" />
-</div>
-
-<sub>Network Security · Penetration Testing · Vulnerability Assessment · Security Auditing</sub>
-
-<!-- ---
-
-## Current Focus & Learning
-
-**Active Projects:**
-- Infrastructure automation with Terraform and Ansible
-- Containerized microservices architecture design
-- AI-powered DevOps workflow optimization
-- Real-time monitoring and alerting systems
-
-**Learning Path:**
-- Advanced Kubernetes patterns and service mesh
-- Machine Learning Operations (MLOps)
-- Security automation and compliance
-- Serverless architecture and edge computing
-
---- -->
-
-## GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=suletetes&theme=transparent&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=suletetes&theme=github-compact&hide_border=true&area=true" alt="Contribution Graph" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=suletetes&theme=transparent" alt="Profile Summary" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=suletetes&theme=transparent&utcOffset=8" alt="Productive Time" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=suletetes&theme=transparent" alt="Repos Per Language" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=suletetes&theme=transparent" alt="Most Commit Language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=suletetes&theme=transparent" alt="Stats" />
-</div>
-
----
-
-## Let's Connect
-
-I'm open to **Software, DevOps, and Cloud Engineering** roles  remote-friendly, and open to freelance and consulting work.
-
-Happy to talk cloud architecture, automation, and building systems that scale. Reach me on [LinkedIn](https://linkedin.com/in/suletete) or by [email](mailto:suleiman.abdulkadir.dev@gmail.com), and see the full body of work on my [portfolio](https://suleops.dev/).
-
----
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/suletetes/suletetes/output/snake.svg" alt="Snake animation" />
-</div>
+Open to opportunities across Software Engineering, DevOps and Cloud Engineering, including remote roles. Also interested in freelance engagements and engineering collaborations.
