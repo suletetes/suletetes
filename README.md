@@ -42,9 +42,9 @@ Standards I hold across the projects above:
 
 ## Core technical stack
 
-- **Cloud and infrastructure:** AWS, Terraform, AWS CDK, AWS SAM, Kubernetes, ArgoCD, Docker, GitHub Actions, AWS CodePipeline, AWS CodeDeploy
-- **Languages and backend:** TypeScript, Python, Node.js, Express, FastAPI
-- **Data and application:** PostgreSQL, DynamoDB, Redis, MongoDB, React
+- **Cloud and infrastructure:** <img src="./assests/icons/devops/aws.svg" height="24" alt="" /> AWS, <img src="./assests/icons/devops/terraform.svg" height="24" alt="" /> Terraform, AWS CDK, AWS SAM, <img src="./assests/icons/devops/kubernetes.svg" height="24" alt="" /> Kubernetes, <img src="./assests/icons/devops/argocd.svg" height="24" alt="" /> ArgoCD, <img src="./assests/icons/devops/docker.svg" height="24" alt="" /> Docker, <img src="./assests/icons/devops/githubactions.svg" height="24" alt="" /> GitHub Actions, AWS CodePipeline, AWS CodeDeploy
+- **Languages and backend:** <img src="./assests/icons/web/typescript.svg" height="24" alt="" /> TypeScript, <img src="./assests/icons/programming/python.svg" height="24" alt="" /> Python, <img src="./assests/icons/web/nodejs.svg" height="24" alt="" /> Node.js, <img src="./assests/icons/web/express.svg" height="24" alt="" /> Express, <img src="./assests/icons/web/fastapi.svg" height="24" alt="" /> FastAPI
+- **Data and application:** <img src="./assests/icons/database/postgresql.svg" height="24" alt="" /> PostgreSQL, DynamoDB, <img src="./assests/icons/database/redis.svg" height="24" alt="" /> Redis, <img src="./assests/icons/database/mongodb.svg" height="24" alt="" /> MongoDB, <img src="./assests/icons/web/react.svg" height="24" alt="" /> React
 
 ## Contact
 
