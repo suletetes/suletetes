@@ -2,7 +2,7 @@
 
 **Software & DevOps Engineer**
 
-I build software systems and automate the cloud infrastructure that supports them. My work focuses on AWS, infrastructure as code, CI/CD and full-stack development.
+I build software applications, automate cloud infrastructure and engineer reliable delivery pipelines. My work spans software engineering, AWS cloud architecture, infrastructure as code, CI/CD automation and application security.
 
 [Portfolio](https://suleops.dev) · [LinkedIn](https://linkedin.com/in/suletete) · [Email](mailto:suleiman.abdulkadir.dev@gmail.com)
 
@@ -16,10 +16,10 @@ I build software systems and automate the cloud infrastructure that supports the
 ## Selected engineering projects
 
 - **[DriftGuard](https://github.com/suletetes/DriftGuard)** (validated prototype)  
-  GitOps platform that reconciles an AWS EKS cluster against Git. Terraform provisions networking, IAM and the cluster; ArgoCD owns day-2 state with Gatekeeper policies and observability. CI runs Terraform checks, policy conformance tests and secret scanning.
+  GitOps platform that reconciles an AWS EKS cluster against Git. Terraform provisions networking, IAM and the cluster; ArgoCD owns day-2 state with Gatekeeper policies and observability. CI runs Terraform checks, policy conformance tests and secret scanning. Architecture notes in [docs/architecture](https://github.com/suletetes/DriftGuard/tree/main/docs/architecture).
 
-- **[VaultStream](https://github.com/suletetes/vaultstream)** (deployed demo, development)  
-  Encrypted file vault on AWS. Per-file KMS envelope encryption, DynamoDB single-table metadata, Redis cache-aside reads and S3 lifecycle tiering, provisioned with AWS CDK. The development environment deploys through GitHub Actions using OIDC, with signed-URL sharing and an audit log.
+- **[VaultStream](https://github.com/suletetes/vaultstream)** (development prototype)  
+  Encrypted file vault on AWS. Per-file KMS envelope encryption, DynamoDB single-table metadata, Redis cache-aside reads and S3 lifecycle tiering, provisioned with AWS CDK. The development environment deploys through GitHub Actions using OIDC, with signed-URL sharing and an audit log. Diagrams in [docs](https://github.com/suletetes/vaultstream/tree/main/docs).
 
 - **[EventForge](https://github.com/suletetes/EventForge)** (validated prototype)  
   Order processing platform that runs ECS Fargate and Lambda in one system: the Express API stays on containers for consistent latency while bursty work runs serverless. Step Functions coordinates a saga with compensation, EventBridge fans out to SQS queues with dead-letter alarms, and X-Ray traces requests.
@@ -32,11 +32,17 @@ I build software systems and automate the cloud infrastructure that supports the
 
 ## Engineering practices
 
-Patterns applied across the projects above: infrastructure as code with plan and validate stages, policy conformance tests and secret scanning in CI ([DriftGuard](https://github.com/suletetes/DriftGuard)), OIDC-based cloud credentials instead of long-lived keys, and architecture documentation kept next to the code ([EventForge](https://github.com/suletetes/EventForge)).
+Standards I hold across the projects above:
+
+- **Reproducible infrastructure:** every environment is version controlled and provisionable from code.
+- **Automated validation:** tests and deployment checks gate changes in CI.
+- **Least privilege:** scoped IAM roles and short-lived credentials.
+- **Observability and recovery:** metrics, traces and rollback paths defined before deployment.
+- **Documentation:** architecture and decisions live next to the code.
 
 ## Core technical stack
 
-- **Cloud and infrastructure:** AWS, Terraform, Kubernetes, ArgoCD, Docker, GitHub Actions
+- **Cloud and infrastructure:** AWS, Terraform, AWS CDK, AWS SAM, Kubernetes, ArgoCD, Docker, GitHub Actions, AWS CodePipeline, AWS CodeDeploy
 - **Languages and backend:** TypeScript, Python, Node.js, Express, FastAPI
 - **Data and application:** PostgreSQL, DynamoDB, Redis, MongoDB, React
 
